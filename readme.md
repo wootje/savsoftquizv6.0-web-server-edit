@@ -1,3 +1,6 @@
+##I did update SavSoft Quiz 5 to make it work with PHP8.5 and added new features:
+https://github.com/wootje/savsoftquiz_v5.2_PHP8.5-ready_new-functions_wootje-edit
+
 ## Removed the need for docker. It's ready to upload to your web server.
 
 Changes:
