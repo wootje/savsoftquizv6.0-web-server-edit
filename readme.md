@@ -1,5 +1,8 @@
 ## Removed the need for docker. It's ready to upload to your web server.
 
+#Check out my version SavSoft Quiz 5 version that is PHP8.5 compatible and has new features:
+https://github.com/wootje/savsoftquiz_v5.2_PHP8.5-ready_new-functions_wootje-edit
+
 Changes:
 1. Removed Docker files
 2. Added 'index.html' to the root directory that redirects you to the login page
